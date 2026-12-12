@@ -53,16 +53,40 @@ I am a technology enthusiast and full-stack software architect passionate about 
 <!-- ANIMATED NEON DIVIDER -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### 📊 Live GitHub Telemetry & Activity Graph
+### ⚡ Engineering Command Center & Live Telemetry
 
+<!-- SELF-HOSTED ANIMATED CYBER HUD -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=atulthakur09&bg_color=0A0A0C&color=00FF88&line=00E5FF&point=FFFFFF&area=true&hide_border=false&border_color=00E5FF" width="100%" />
+  <a href="https://codenix-devs.vercel.app">
+    <img src="./codenix-hud.svg" width="100%" alt="CodeNix Engineering Command Center" />
+  </a>
 </div>
 
+<br/>
+
+<!-- STREAK + TOP LANGUAGES -->
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=atulthakur09&show_icons=true&bg_color=0A0A0C&title_color=00FF88&icon_color=00E5FF&text_color=FFFFFF&border_color=00E5FF" />
   <img height="175em" src="https://github-readme-streak-stats.herokuapp.com/?user=atulthakur09&background=0A0A0C&stroke=00E5FF&ring=00FF88&fire=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF88&sideLabels=00E5FF&dates=94A3B8&border=00E5FF" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atulthakur09&layout=compact&langs_count=6&bg_color=0A0A0C&title_color=00FF88&text_color=FFFFFF&border_color=00E5FF" />
 </div>
+
+<br/>
+
+<!-- CLIENT CONVERSION CTA -->
+<div align="center">
+  <a href="mailto:codenix.devs@gmail.com">
+    <img src="https://img.shields.io/badge/🚀_START_A_PROJECT-00FF88?style=for-the-badge&logoColor=0A0A0C" />
+  </a>
+  <a href="https://codenix-devs.vercel.app">
+    <img src="https://img.shields.io/badge/🌐_VIEW_LIVE_PORTFOLIO-00E5FF?style=for-the-badge&logoColor=0A0A0C" />
+  </a>
+  <a href="https://instagram.com/codenix.devs">
+    <img src="https://img.shields.io/badge/💬_DM_ON_INSTAGRAM-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</div>
+
+<!-- ANIMATED NEON DIVIDER -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ### ✍️ Random Dev Quote
 <div align="center">

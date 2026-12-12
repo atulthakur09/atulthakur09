@@ -82,12 +82,6 @@ export const CodeNixCommitment = {
 ```
 
 <div align="center">
-  <img src="https://img.shields.io/badge/⚡_99.9%25_UPTIME_ARCHITECTURE-0A0A0C?style=for-the-badge&logo=cloudflare&logoColor=00FF88" />
-  <img src="https://img.shields.io/badge/🔐_ENCRYPTED_BY_DEFAULT-0A0A0C?style=for-the-badge&logo=letsencrypt&logoColor=00E5FF" />
-  <img src="https://img.shields.io/badge/🚀_ON--TIME_PRODUCTION_DELIVERY-0A0A0C?style=for-the-badge&logo=rocket&logoColor=00FF88" />
-</div>
-
-<div align="center">
   <img src="https://img.shields.io/badge/99.9%25_UPTIME_ARCHITECTURE-0A0A0C?style=for-the-badge&logo=cloudflare&logoColor=00FF88" />
   <img src="https://img.shields.io/badge/ENCRYPTED_BY_DEFAULT-0A0A0C?style=for-the-badge&logo=letsencrypt&logoColor=00E5FF" />
   <img src="https://img.shields.io/badge/ON--TIME_PRODUCTION_DELIVERY-0A0A0C?style=for-the-badge&logo=rocket&logoColor=00FF88" />
